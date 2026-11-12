@@ -1,0 +1,10 @@
+{
+  "name": "Aditya Kumar",
+  "email": "aditya.kumar@example.com",
+  "status": "Field Survey Specialist",
+  "stats": {
+    "completed": 12,
+    "pending": 3,
+    "total": 15
+  }
+}
